@@ -1,3 +1,5 @@
+> 📚 本文精简版与其他 AI 订阅付款教程见合集站 [AI 订阅海外付款教程](https://shiqi446-blip.github.io/)（本篇：[网页版](https://shiqi446-blip.github.io/wildcard-alternative/)）
+
 # 野卡停了用什么？2026 年 12 月复查：官网仍显示「已暂停」，四家虚拟卡停服时间线、余额去向、ChatGPT / Claude / Gemini 换卡续费步骤
 
 > 核实日期：2026-12-18（北京时间）。价格、规则以各服务官方页面为准，可能随时调整。
