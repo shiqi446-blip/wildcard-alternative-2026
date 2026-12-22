@@ -66,7 +66,7 @@
 利益相关：本文由 Pink Card 团队整理。Pink Card 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），不是信用卡，不能透支，先付钱后用。
 
 - **运营方**：Pink Wallet Technology Inc.，加拿大本地金融科技公司，持加拿大 FINTRAC MSB 登记（C100001073），可在 [FINTRAC 官方名录](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 自行查询；有 [iOS App](https://apps.apple.com/us/app/id6756553472)。
-- **怎么买**：在 [pinkcard.cc](https://pinkcard.cc/) 选面值，支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱。
+- **怎么买**：在 [pinkcard.cc](https://pinkcard.cc/?s=github&c=gh01) 选面值，支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱。
 - **费用**：开卡费 $10 + 服务费 3%（按「面值 + $10」算）；支付宝（人民币）另加 3% 通道费；月费 $2.50（每月 1 号从卡内余额扣）；每笔扣款 $1（失败也收，失败的每卡每月最多收 3 笔）；续充 $5 + 5%（按「续充额 + $5」算），最低续充 $30，付款后 5–10 分钟内到卡，卡号不变。网页预设面值 $50 / $110 / $220 / $500 / $1000，自定义最低 $50；$110 面值合计 $123.60（不含支付宝 3%）。
 - **数据**：在 ChatGPT、Gemini、Grok、Cursor、Devin、Claude 网页订阅扣款成功率 99% 以上；被拒的约 85% 是余额不够这一笔（UTC 2026-09-17 至 11-16）。
 
@@ -95,7 +95,7 @@
 **新卡绑 Claude 一定能用吗？**
 不一定。卡能扣款是一回事，账号所在地区是否在 Anthropic 支持名单里是另一回事。
 
-更详细的停服出处和换卡说明，见 [野卡现在还能订 ChatGPT 吗](https://pinkcard.cc/ai-tips/wildcard-onekey-dupay-alternative/)。
+更详细的停服出处和换卡说明，见 [野卡现在还能订 ChatGPT 吗](https://pinkcard.cc/ai-tips/wildcard-onekey-dupay-alternative/?s=github&c=gh01)。
 
 ---
 <sub>本文由 Pink Card 团队整理维护，信息以各服务官方页面为准，欢迎提 issue 纠错。</sub>
